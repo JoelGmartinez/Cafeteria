@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="/cafe-macondo.svg" type="image/svg+xml">
+        <title>Cafetería Macondo</title>
+        <meta name="description" content="Cafetería Macondo - Descubre el auténtico sabor del café en Santa Marta, Colombia.">
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body class="font-sans bg-amber-50 text-gray-800">
+    <!-- Header -->
+    <header class="sticky top-0 w-full z-50 bg-white shadow-md h-[70px]">
+        <nav class="mx-auto px-6 flex justify-between items-center max-w-6xl h-full">
+            <div class="flex items-center">
+                <img class="w-12 m-1" src="/cafe-macondo.svg" alt="">
+                <!-- <i class="fas fa-coffee text-amber-700 text-4xl mr-2"></i> -->
+                <span class="text-2xl font-bold text-[#0e851e]">Macondo</span>
+            </div>
+
+            <!-- Menú -->
+            <div class="hidden md:flex space-x-8 font-bold">
+                <a href="#inicio" class="text-amber-800 hover:text-[#0e851e] transition">Inicio</a>
+                <a href="#menu" class="text-amber-800 hover:text-[#0e851e] transition">Menú</a>
+                <a href="#galeria" class="text-amber-800 hover:text-[#0e851e] transition">Galería</a>
+                <a href="#nosotros" class="text-amber-800 hover:text-[#0e851e] transition">Nosotros</a>
+                <a href="#contacto" class="text-amber-800 hover:text-[#0e851e] transition">Contacto</a>
+            </div>
+
+            <!-- Botón móvil -->
+            <button id="mobile-menu-button" class="md:hidden text-amber-800">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+
+        <!-- Menú móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white py-2 px-4 shadow-lg">
+            <a href="#inicio" class="block py-2 text-amber-800 hover:text-amber-600">Inicio</a>
+            <a href="#menu" class="block py-2 text-amber-800 hover:text-amber-600">Menú</a>
+            <a href="#galeria" class="block py-2 text-amber-800 hover:text-amber-600">Galería</a>
+            <a href="#nosotros" class="block py-2 text-amber-800 hover:text-amber-600">Nosotros</a>
+            <a href="#contacto" class="block py-2 text-amber-800 hover:text-amber-600">Contacto</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="inicio" class="pt-24 pb-16 md:pt-32 md:pb-24 bg-cover bg-center h-[85vh]"
+        style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80')">
+        <div class="mx-auto px-6 text-center text-white h-full flex flex-col justify-center items-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 animate-fade-in">Descubre el auténtico sabor del café</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto animate-fade-in delay-100">Cada taza cuenta una
+                historia. Ven y cuenta la tuya.</p>
+            <div class="animate-fade-in delay-200">
+                <a href="https://joelmg.netlify.app/"
+                    target="_blank"
+                    class="reserve-btn inline-block px-8 py-3 rounded-full text-white font-bold text-lg">Reserva una
+                    mesa</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section id="nosotros" class="py-16 bg-white max-w-6xl mx-auto mt-8 rounded-xl">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 p-6  md:mb-0 animate-fade-in">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80"
+                        alt="Interior de la cafetería" class="rounded-lg shadow-xl w-full h-auto">
+                </div>
+                <div class="md:w-1/2 md:pl-12 animate-fade-in delay-100 ">
+                    <h2 class="text-3xl md:text-4xl font-bold text-amber-800 mb-6">Nuestra Historia</h2>
+                    <p class="text-gray-600 mb-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate ea ipsam hic animi repellendus nihil dolorem a
+                         ad sint quis et voluptatibus delectus nisi alias aut consequuntur, quasi deserunt natus.
+                    </p>
+                    <p class="text-gray-600 mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores dignissimos, incidunt 
+                        ipsa nihil, eaque.
+                         
+                    </p>
+                    <div class="flex flex-col">
+
+                        <div class="flex  mb-4">
+                            <div class="flex items-center ">
+                                <i class="fas fa-seedling text-3xl mr-4 text-[#0e851e]"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg text-amber-800">Granos de calidad</h3>
+                                <p class="text-gray-600">Seleccionamos los mejores granos de la región cafeteras.</p>
+                            </div>
+                        </div>
+                        <div class="flex  mb-4">
+                            <div class="flex items-center ">
+                                <img class="w-10 mr-4" src="/cafe-macondo.svg" alt="">
+                                <!-- <i class="fas fa-seedling text-3xl mr-4 text-amber-700"></i> -->
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg text-amber-800">Café de calidad</h3>
+                                <p class="text-gray-600">Seleccionamos los mejores granos de las regiones cafetaleras
+                                    más prestigiosas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu  -->
+    <section id="menu" class="py-16 bg-amber-50 flex items-center">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-amber-800 mb-12">Nuestro Menú</h2>
+
+            <div class="flex justify-center mb-8">
+                <div class="inline-flex rounded-md shadow-sm" role="group">
+                    <button type="button"
+                        class="menu-tab px-4 py-2 text-sm font-medium rounded-l-lg bg-amber-700 text-white"
+                        data-category="bebidas">
+                        Bebidas
+                    </button>
+                    <button type="button" class="menu-tab px-4 py-2 text-sm font-medium bg-white text-amber-800"
+                        data-category="comidas">
+                        Comidas
+                    </button>
+                    <button type="button"
+                        class="menu-tab px-4 py-2 text-sm font-medium rounded-r-lg bg-white text-amber-800"
+                        data-category="postres">
+                        Postres
+                    </button>
+                </div>
+            </div>
+
+            <div id="menu-content" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Bebidas -->
+
+                <div class="menu-item category-bebidas hidden bg-white rounded-lg shadow-md overflow-hidden">
+                    <div
+                        class="flex items-center text-amber-600 h-48 bg-cover bg-bottom bg-[url('https://images.pexels.com/photos/2299028/pexels-photo-2299028.jpeg')]">
+                        <!-- Imagen -->
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4 ">
+                            <h3 class="text-xl font-bold text-amber-800">Espresso</h3>
+                            <span
+                                class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-semibold">$2.000</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Un shot intenso de nuestro mejor café, preparado al momento.</p>
+                    </div>
+                </div>
+
+                <div class="menu-item category-bebidas hidden bg-white rounded-lg shadow-md overflow-hidden">
+                    <div
+                        class="flex items-center text-amber-600 h-48 bg-cover bg-center bg-[url('https://images.pexels.com/photos/302901/pexels-photo-302901.jpeg')]">
+                        <!-- Imagen -->
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4 ">
+                            <h3 class="text-xl font-bold text-amber-800">Cappuccino</h3>
+                            <span
+                                class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-semibold">$3.000</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Espresso con leche vaporizada y una capa de espuma cremosa.</p>
+                    </div>
+                </div>
+
+
+
+                <div class="menu-item category-bebidas hidden bg-white rounded-lg shadow-md overflow-hidden">
+                    <div
+                        class="flex items-center text-amber-600 h-48 bg-cover bg-center bg-[url('https://images.pexels.com/photos/16230543/pexels-photo-16230543.jpeg')]">
+
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4 ">
+                            <h3 class="text-xl font-bold text-amber-800">Latte de Vainilla</h3>
+                            <span
+                                class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-semibold">$4.000</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Espresso con leche vaporizada y un toque de vainilla natural.</p>
+                    </div>
+                </div>
+
+                <!-- Comidas -->
+
+                <div class="menu-item category-comidas hidden bg-white rounded-lg shadow-md overflow-hidden">
+                    <div
+                        class="flex items-center text-amber-600 h-48 bg-cover bg-bottom bg-[url('https://images.pexels.com/photos/5840411/pexels-photo-5840411.jpeg')]">
+                        <!-- Imagen -->
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4 ">
+                            <h3 class="text-xl font-bold text-amber-800">Tostadas Avocado</h3>
+                            <span
+                                class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-semibold">$6.000</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Pan de masa madre con aguacate, tomate cherry y semillas de
+                            sésamo.</p>
+                    </div>
+                </div>
+
+                <div class="menu-item category-comidas hidden bg-white rounded-lg shadow-md overflow-hidden">
+                    <div
+                        class="flex items-center text-amber-600 h-48 bg-cover bg-center bg-[url('https://images.pexels.com/photos/17180485/pexels-photo-17180485.jpeg')]">
+                        <!-- Imagen -->
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4 ">
+                            <h3 class="text-xl font-bold text-amber-800">Bagel con Salmón</h3>
+                            <span
+                                class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-semibold">$8.000</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Bagel integral con salmón ahumado, queso crema y alcaparras.</p>
+                    </div>
+                </div>
+
+                <div class="menu-item category-comidas hidden bg-white rounded-lg shadow-md overflow-hidden">
+                    <div
+                        class="flex items-center text-amber-600 h-48 bg-cover bg-center bg-[url('https://images.pexels.com/photos/103124/pexels-photo-103124.jpeg')]">
+                        <!-- Imagen -->
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4 ">
+                            <h3 class="text-xl font-bold text-amber-800">Desayuno</h3>
+                            <span
+                                class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-semibold">$5.500</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Deliciosa tarta con un 70% de cacao y un toque de sal marina.</p>
+                    </div>
+                </div>
+
+
+                <!-- Postres -->
+                <div class="menu-item category-postres hidden bg-white rounded-lg shadow-md overflow-hidden">
+                    <div
+                        class="flex items-center text-amber-600 h-48 bg-cover bg-center bg-[url('https://images.pexels.com/photos/3892469/pexels-photo-3892469.jpeg')]">
+
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4 ">
+                            <h3 class="text-xl font-bold text-amber-800">Croissant</h3>
+                            <span
+                                class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-semibold">$3.000</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Crujiente por fuera y esponjoso por dentro, horneado diariamente.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="menu-item category-postres hidden bg-white rounded-lg shadow-md overflow-hidden">
+                    <div
+                        class="flex items-center text-amber-600 h-48 bg-center bg-cover bg-[url('https://images.pexels.com/photos/31544096/pexels-photo-31544096.jpeg')]">
+                        <!-- Imagen -->
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4 ">
+                            <h3 class="text-xl font-bold text-amber-800">Tarta de Chocolate</h3>
+                            <span
+                                class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm font-semibold">$5.500</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Deliciosa tarta con un 70% de cacao y un toque de sal marina..</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="py-16 bg-white ">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-amber-800 mb-12">Nuestro Espacio</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1887&q=80"
+                        alt="Interior de la cafetería"
+                        class="w-full h-64 object-cover transition duration-500 hover:scale-105">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1890&q=80"
+                        alt="Barista preparando café"
+                        class="w-full h-64 object-cover transition duration-500 hover:scale-105">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1887&q=80"
+                        alt="Tarta de chocolate"
+                        class="w-full h-64 object-cover transition duration-500 hover:scale-105">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                        alt="Café con arte latte"
+                        class="w-full h-64 object-cover transition duration-500 hover:scale-105">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1463797221720-6b07e6426c24?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80"
+                        alt="Terraza exterior" class="w-full h-64 object-cover transition duration-500 hover:scale-105">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1887&q=80"
+                        alt="Grupo de amigos en la cafetería"
+                        class="w-full h-64 object-cover transition duration-500 hover:scale-105">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="py-16 bg-amber-100 ">
+        <div class="container mx-auto px-6 flex flex-col items-center ">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-amber-800 mb-12">Lo que dicen nuestros clientes
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-7xl ">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="flex items-center text-amber-600 mr-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-gray-500 text-sm">Hace 1 semana</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia ipsam quasi iure cupiditate modi neque."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Cliente satisfecho"
+                            class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <h4 class="font-bold text-amber-800">María</h4>
+                            <!-- <p class="text-gray-500 text-sm">Cliente frecuente</p> -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="flex items-center text-amber-600 mr-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="text-gray-500 text-sm">Hace 3 días</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia ipsam quasi iure cupiditate modi neque."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Cliente satisfecho"
+                            class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <h4 class="font-bold text-amber-800">Carlos</h4>
+                            <!-- <p class="text-gray-500 text-sm">Primera visita</p> -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="flex items-center text-amber-600 mr-4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-gray-500 text-sm">Ayer</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia ipsam quasi iure cupiditate modi neque."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Cliente satisfecho"
+                            class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <h4 class="font-bold text-amber-800">Laura</h4>
+                            <!-- <p class="text-gray-500 text-sm">Cliente desde 2020</p> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-16 bg-white">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h2 class="text-3xl md:text-4xl font-bold text-amber-800 mb-6">Visítanos</h2>
+
+                    <div class="mb-8 flex flex-wrap">
+                        <div class="flex items-start mb-4 min-w-[200px]">
+                            <i class="fas fa-map-marker-alt text-amber-700 mt-1 mr-3"></i>
+                            <div>
+                                <h3 class="font-bold text-lg text-amber-800">Dirección</h3>
+                                <p class="text-gray-600">Calle ###, 123<br>Santa Marta, Colombia</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start mb-4 min-w-[300px]">
+                            <i class="fas fa-clock text-amber-700 mt-1 mr-3"></i>
+                            <div>
+                                <h3 class="font-bold text-lg text-amber-800">Horario</h3>
+                                <p class="text-gray-600">Lunes a Viernes: 7:30 - 20:00<br>Sábado y Domingo: 8:00 - 22:00
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start min-w-[200px]">
+                            <i class="fas fa-phone-alt text-amber-700 mt-1 mr-3"></i>
+                            <div>
+                                <h3 class="font-bold text-lg text-amber-800">Contacto</h3>
+                                <p class="text-gray-600">300 000 0000<br>@macondocafe.com</p>
+                            </div>
+                        </div>
+
+                        <div class="flex space-x-4 justify-center items-center min-w-[200px] ">
+                            <a href="#" class="text-amber-700 hover:text-[#0e851e] text-2xl"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-amber-700 hover:text-[#0e851e] text-2xl"><i
+                                    class="fab fa-facebook"></i></a>
+                            <a href="#" class="text-amber-700 hover:text-[#0e851e] text-2xl">
+                                
+                                <i class="fab fa-brands fa-x-twitter"></i>
+                                </a>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <div class="md:w-1/2 md:pl-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-amber-800 mb-6">Reserva una mesa</h2>
+                    <form id="reservation-form" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-gray-700 mb-2">Nombre completo</label>
+                            <input type="text" id="name"
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        </div>
+
+                        <!-- <div>
+                            <label for="email" class="block text-gray-700 mb-2">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        </div> -->
+
+                        <div>
+                            <label for="phone" class="block text-gray-700 mb-2">Teléfono</label>
+                            <input type="tel" id="phone"
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500">
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label for="date" class="block text-gray-700 mb-2">Fecha</label>
+                                <input type="date" id="date"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500">
+                            </div>
+
+                            <div>
+                                <label for="time" class="block text-gray-700 mb-2">Hora</label>
+                                <input type="time" id="time"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="guests" class="block text-gray-700 mb-2">Número de personas</label>
+                            <select id="guests"
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                <option value="1">1 persona</option>
+                                <option value="2">2 personas</option>
+                                <option value="3">3 personas</option>
+                                <option value="4">4 personas</option>
+                                <option value="5">5 personas</option>
+                                <option value="6">6+ personas</option>
+                            </select>
+                        </div>
+
+                        <button type="submit"
+                            class="reserve-btn w-full py-3 rounded-lg text-white font-bold">Reservar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa -->
+    <div class="h-96 w-full">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62614.49438369052!2d-74.22359679001309!3d11.23152237010545!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ef4f66ff59a173d%3A0x124b95fc153af9b8!2sSanta%20Marta%2C%20Magdalena!5e0!3m2!1ses-419!2sco!4v1754674296677!5m2!1ses-419!2sco" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-amber-900 text-white pt-6 pb-1">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center">
+                        
+                        <span class="text-xl font-bold text-amber-100">Macondo Café</span>
+                    </div>
+                    <p class="mt-2 text-amber-200">El mejor café, los mejores momentos.</p>
+                </div>
+
+                <div class="flex flex-col items-center md:items-end">
+                    <p class="mb-2 text-amber-200">Síguenos en redes sociales</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-amber-200 hover:text-white text-3xl"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-amber-200 hover:text-white text-3xl"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-amber-200 hover:text-white text-3xl"><i class="fab fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-amber-800 mt-8 pt-6 text-center text-amber-300 text-sm">
+                <p>© 2025 Macondo Café. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
